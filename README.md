@@ -562,3 +562,7 @@ Blender 的 5 张氛围图就是这一关的美术方向。
 
 - Godot：`E:\Godot_v4.7.2-stable_win64.exe\Godot_v4.7.2-stable_win64_console.exe`
 - Blender：`E:\apps\blender-5.2.1-windows-x64\blender.exe`（Cycles + OptiX）
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
